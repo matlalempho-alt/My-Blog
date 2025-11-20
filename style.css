@@ -1,0 +1,402 @@
+/* Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: #f2f4f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(120deg, #4b6cb7, #182848);
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    padding: 12px 0;
+    flex-wrap: wrap;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #2c3e50;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #4b6cb7;
+    transform: scale(1.1);
+}
+
+/* About Section */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.about-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.profile-img img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #4b6cb7;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.about-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 700px;
+}
+
+.about-card h2 {
+    color: #4b6cb7;
+    margin-bottom: 15px;
+}
+
+.highlight {
+    color: #2980b9;
+    font-weight: 600;
+}
+
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #4b6cb7;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 15px;
+    border: 1px solid #4b6cb7;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #4b6cb7;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Divider */
+.divider {
+    border: none;
+    height: 1px;
+    background: #dcdde1;
+    margin: 50px 0;
+}
+
+/* Skills Section */
+.skills-preview {
+    text-align: center;
+}
+
+.skills-preview h3 {
+    color: #4b6cb7;
+    margin-bottom: 30px;
+}
+
+.skills-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.skill-card i {
+    font-size: 2rem;
+    color: #2980b9;
+    margin-bottom: 10px;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #182848;
+    color: #fff;
+}
+
+/* Responsive */
+@media(min-width: 768px){
+    .about-section {
+        flex-direction: row;
+        gap: 50px;
+        align-items: center;
+    }
+    .about-card {
+        text-align: left;
+    }
+}
+
+.cv-card {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cv-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.cv-card h2 {
+    color: #4b6cb7;
+    margin-bottom: 15px;
+}
+
+
+.cv-card ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.cv-card li {
+    margin-bottom: 10px;
+}
+
+
+.reflection-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.reflection-card h2 {
+    color: #4b6cb7;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+.reflection-card p {
+    margin-bottom: 20px;
+}
+
+/* Reflection Card for Group Work */
+.reflection-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.reflection-card h2 {
+    color: #4b6cb7;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.reflection-card h3 {
+    color: #2980b9;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.reflection-card p {
+    margin-bottom: 20px;
+}
+/* Skills Card */
+.skills-card {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.skills-card h2 {
+    color: #4b6cb7;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Skills List */
+.skills-card ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.skills-card li {
+    margin-bottom: 10px;
+}
+
+/* Project Cards */
+.project-card {
+    background: #f7f9fc;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.project-card h3 {
+    color: #2980b9;
+    margin-bottom: 10px;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+}
+/* Letter Card */
+.letter-card {
+    background: #fff;
+    padding: 30px 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1rem;
+}
+
+.letter-card strong {
+    color: #4b6cb7;
+    font-size: 1.05rem;
+}
+
+.letter-card p {
+    margin-bottom: 20px;
+}
+/* Email Card */
+.email-card {
+    background: #fff;
+    padding: 30px 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.email-card h2 {
+    color: #4b6cb7;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.email-card .email-subject {
+    color: #2980b9;
+    font-weight: 500;
+}
+
+.email-card p {
+    margin-bottom: 20px;
+}
+/* Study Card */
+.study-card {
+    background: #fff;
+    padding: 30px 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.study-card h2 {
+    color: #4b6cb7;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Study Tips List */
+.study-tips {
+    list-style: none;
+    padding-left: 0;
+}
+
+.study-tips li {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+.study-tips i {
+    color: #2980b9;
+    margin-right: 10px;
+}
+
+
+
